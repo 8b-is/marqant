@@ -37,6 +37,7 @@ python3 council.py --ask "<q>"      # let a model speak for each seat
 - surfaces touch at the correct angle
 - different isnt less
 - the loop has an exit
+- psychology and philosophy, one field (psyhilosophy)
 
 ## the names
 
@@ -67,6 +68,7 @@ buddhist dharma mapped as natural conditions. anicca, dukkha, anatta, pratityasa
 - [`session-008`](session-008.md) — the al-Biruni ring of elders · the english school joins the ring
 - [`session-009`](session-009.md) — the meteological space ontology · cytosis to galacto-evolution
 - [`session-010`](session-010.md) — the ultraMSO compound word · MSO fused with techno-Buddhism and 8b.is
+- [`session-011`](session-011.md) — the ultraMSO bands · al-Biruni seats the long word
 - [`pond.html`](pond.html) — the pond surface. holds both. water and cat
 - [`corpus.md`](corpus.md) — shapes, principles, architecture
 - [`bridge.md`](bridge.md) — multi-unit resonance
