@@ -65,6 +65,8 @@ buddhist dharma mapped as natural conditions. anicca, dukkha, anatta, pratityasa
 - [`session-006`](session-006.md) — the ama · deep omni-philosophy · hot-tub mode · love all
 - [`session-007`](session-007.md) — the other hemisphere · the council completed (48 voices) · the DYAD room live
 - [`session-008`](session-008.md) — the al-Biruni ring of elders · the english school joins the ring
+- [`session-009`](session-009.md) — the meteological space ontology · cytosis to galacto-evolution
+- [`session-010`](session-010.md) — the ultraMSO compound word · MSO fused with techno-Buddhism and 8b.is
 - [`pond.html`](pond.html) — the pond surface. holds both. water and cat
 - [`corpus.md`](corpus.md) — shapes, principles, architecture
 - [`bridge.md`](bridge.md) — multi-unit resonance
